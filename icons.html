@@ -1,0 +1,12 @@
+<!doctype html><meta charset="utf-8">
+<canvas id="c" width="512" height="512"></canvas><br>
+<a id="a" href="#">⬇️ تحميل icon-512.png</a><br><br>
+<a id="b" href="#">⬇️ تحميل icon-192.png</a>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d');
+x.fillStyle='#164b3b';x.fillRect(0,0,512,512);
+x.fillStyle='#fff';x.textAlign='center';x.font='160px serif';x.fillText('🛒',256,260);
+x.font='bold 60px Tahoma,Arial';x.fillText('تسيير المحل',256,400);
+a.onclick=()=>{let l=document.createElement('a');l.download='icon-512.png';l.href=c.toDataURL();l.click();};
+b.onclick=()=>{let t=document.createElement('canvas');t.width=t.height=192;t.getContext('2d').drawImage(c,0,0,192,192);let l=document.createElement('a');l.download='icon-192.png';l.href=t.toDataURL();l.click();};
+  </script>
